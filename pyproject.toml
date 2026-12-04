@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-protocol-wire-inspector"
+version = "0.1.0"
+description = "Auto-detects and decodes mixed MCP, A2A, and AG-UI JSON-RPC/SSE wire frames into normalized audit records with latency and payload telemetry"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+agent-protocol-wire-inspector = "agent_protocol_wire_inspector.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["agent_protocol_wire_inspector*"]
